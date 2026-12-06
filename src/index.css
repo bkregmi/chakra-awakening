@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@keyframes soundRipple {
+  0% {
+    transform: scaleY(0.15);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

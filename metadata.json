@@ -1,0 +1,6 @@
+{
+  "name": "Chakra Awakening Explorer",
+  "description": "An immersive full-stack interactive guide to the 7 chakras, Kundalini awakening, and Raja Yoga based on Swami Vivekananda's philosophy. Features custom-generated ethereal lotus images, dynamic Web Audio solfeggio tones, breathing exercises, and an AI spiritual guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

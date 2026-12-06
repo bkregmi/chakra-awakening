@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0C0A09" />
+  <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.35" />
+  <path d="M32 14C26 22 26 30 32 38C38 30 38 22 32 14Z" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B" stroke-width="1.6" stroke-linejoin="round" />
+  <path d="M32 38C22 34 15 28 14 21C22 22 28 28 32 38Z" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M32 38C42 34 49 28 50 21C42 22 36 28 32 38Z" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M32 42C22 42 15 39 12 34C18 33 25 36 32 42Z" fill="#A78BFA" fill-opacity="0.22" stroke="#A78BFA" stroke-width="1.4" stroke-linejoin="round" />
+  <path d="M32 42C42 42 49 39 52 34C46 33 39 36 32 42Z" fill="#A78BFA" fill-opacity="0.22" stroke="#A78BFA" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="32" cy="48" r="2.2" fill="#EF4444" />
+  <circle cx="32" cy="42" r="2.2" fill="#F97316" />
+  <circle cx="32" cy="36" r="2.2" fill="#EAB308" />
+  <circle cx="32" cy="30" r="2.2" fill="#10B981" />
+  <circle cx="32" cy="24" r="2.2" fill="#38BDF8" />
+  <circle cx="32" cy="18" r="2.2" fill="#818CF8" />
+  <circle cx="32" cy="12" r="2.2" fill="#C084FC" />
+</svg>
